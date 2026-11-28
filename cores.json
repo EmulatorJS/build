@@ -1275,5 +1275,55 @@
         "save": "srm",
         "license": "license.txt",
         "repo": "https://github.com/EmulatorJS/blueMSX-libretro"
+    },
+    {
+        "name": "mamearcade",
+        "extensions": [
+            "zip",
+            "7z",
+            "chd",
+            "cmd"
+        ],
+        "makeoptions": {
+            "buildpath": "./",
+            "makescript": "Makefile.libretro",
+            "arguments": [
+                "SUBTARGET=arcade",
+                "SOURCEFILTER=src/mame/arcade.flt",
+                "NOWERROR=1"
+            ]
+        },
+        "options": {
+            "defaultWebGL2": true,
+            "requiresWebgl2": true,
+            "supportsMouse": true
+        },
+        "save": true,
+        "license": "COPYING",
+        "repo": "https://github.com/libretro/mame"
+    },
+    {
+        "name": "vis",
+        "extensions": [
+            "chd",
+            "cmd"
+        ],
+        "makeoptions": {
+            "buildpath": "./",
+            "makescript": "Makefile.libretro",
+            "arguments": [
+                "SUBTARGET=vis",
+                "SOURCES=src/mame/trs/vis.cpp",
+                "NOWERROR=1"
+            ]
+        },
+        "options": {
+            "defaultWebGL2": true,
+            "requiresWebgl2": true,
+            "supportsMouse": true
+        },
+        "save": true,
+        "license": "COPYING",
+        "repo": "https://github.com/libretro/mame"
     }
 ]
